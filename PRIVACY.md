@@ -2,14 +2,25 @@
 
 **Effective Date:** 2025-12-02
 
-Here describes the privacy policy for the "Modern Snake" app (the "Service").
+This Privacy Policy explains how "Modern Snake" (the "App") collects, uses, and discloses information about you.
 
-## 1. Information Collection and Use
-We do not collect, store, or share any personal information or usage data from our users. The game operates entirely offline, and all game data (such as high scores and unlocked skins) is stored locally on your device.
+## 1. Information We Collect
+While the developer of the App does not directly collect or store your personal identity information (such as your name or email), the App uses third-party services that may collect information used to identify you.
 
-## 2. Third-Party Services
-If we update the app to include third-party services (such as advertising networks or analytics tools) in the future, we will update this privacy policy to reflect those changes.
+## 2. Advertising (AdMob)
+We use **Google AdMob** to display banner ads in our App. Google AdMob may collect and use the following data to provide personalized ads and analyze ad performance:
+* **Device Identifiers:** Such as Advertising ID (IDFA) on iOS.
+* **Usage Data:** Information about how you interact with the ads.
+* **Diagnostics:** Crash logs and performance data.
 
-## 3. Contact Us
+For more information on how Google AdMob collects and uses data, please refer to Google's Privacy Policy: https://policies.google.com/privacy
+
+## 3. Opt-Out of Targeted Advertising
+You can limit the ad tracking on your iOS device by going to **Settings > Privacy > Tracking** and managing your preferences.
+
+## 4. Changes to This Privacy Policy
+We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes.
+
+## 5. Contact Us
 If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
 [https://github.com/muh-hsuan/Modern-Snake-Support/issues]
